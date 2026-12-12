@@ -1,0 +1,16 @@
+# Dependencies and caches
+node_modules/
+.npm-cache/
+.npx/
+
+# Local verification artifacts
+*.png
+*.log
+verify-ui.js
+bkzy-check.js
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
